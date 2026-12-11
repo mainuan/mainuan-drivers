@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>org.mainuan.Drivers</id>
+  <name>Mainuan Drivers</name>
+  <summary>Detect your hardware and install the right drivers</summary>
+  <summary xml:lang="pt">Detete o seu hardware e instale os drivers certos</summary>
+  <summary xml:lang="pt_BR">Detecte seu hardware e instale os drivers certos</summary>
+  <summary xml:lang="es">Detecte su hardware e instale los drivers adecuados</summary>
+  <summary xml:lang="fr">Détectez votre matériel et installez les bons pilotes</summary>
+  <developer_name>David Caixinha</developer_name>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-or-later</project_license>
+  <description><p>Mainuan Drivers detects the hardware of the computer and installs the matching drivers: NVIDIA, AMD and Intel graphics, Wi-Fi and Bluetooth, virtual machine tools and printers. A second menu installs drivers by category: graphics, printers, scanners, graphics tablets, 2-in-1 laptops, labels, capture cards, gaming devices, wireless, laptops, pro audio, network, fingerprint readers, UPS, RGB and virtual machines. The language follows the system (Portuguese, Brazilian Portuguese, Spanish, French or English).</p></description>
+  <launchable type="desktop-id">org.mainuan.Drivers.desktop</launchable>
+  <provides><binary>mainuan-drivers</binary></provides>
+</component>

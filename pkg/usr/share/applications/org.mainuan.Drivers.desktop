@@ -1,0 +1,14 @@
+[Desktop Entry]
+Type=Application
+Name=Mainuan Drivers
+Comment=Detect your hardware and install the right drivers
+Comment[pt]=Detete o seu hardware e instale os drivers certos
+Comment[pt_BR]=Detecte seu hardware e instale os drivers certos
+Comment[es]=Detecte su hardware e instale los drivers adecuados
+Comment[fr]=Détectez votre matériel et installez les bons pilotes
+Exec=mainuan-drivers
+Icon=mainuan-drivers
+Terminal=false
+Categories=System;Settings;HardwareSettings;
+Keywords=drivers;hardware;nvidia;amd;intel;wifi;printer;
+StartupWMClass=mainuan-drivers
