@@ -16,8 +16,8 @@ Detect your computer's hardware and install the right drivers, all in one place.
 ## Screenshots
 
 <div align="center">
-  <img src="assets/screenshots/screenshot1.png" width="32%" alt="Meus Drivers"/>
-  <img src="assets/screenshots/screenshot2.png" width="32%" alt="Meus Drivers com menu extendido"/>
+  <img src="assets/screenshots/Screenshot1.png" width="32%" alt="Meus Drivers"/>
+  <img src="assets/screenshots/Screenshot2.png" width="32%" alt="Meus Drivers com menu extendido"/>
 </div>
 
 ## Features
